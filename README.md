@@ -176,5 +176,5 @@ npm test
 - **Status labels are demo logic, not medical guidance.** The Normal / Elevated / High Risk / Hypoglycemia labels in the ledger and the target ranges on the intake screen are simple threshold classifications built for this demo. They are not medical advice.
 - **Seed dates are relative to when you run the seed**, so all three report types have data immediately: the Daily report for today and the Month-to-Date report work out of the box.
 - **"Monthly" report** always covers the calendar month before the reference date's month.
-- **Production deployment is out of scope** for this take-home - the app runs locally in development mode. The Neon `DATABASE_URL` format is supported so the same code works against a hosted database.
+- **Production deployment is out of scope** here - the app runs locally in development mode. The Neon `DATABASE_URL` format is supported so the same code works against a hosted database.
 - `neon.ts` at the repo root is optional configuration for the Neon CLI's branch management. The app does not read it at runtime; it is safe to ignore for local setup.
